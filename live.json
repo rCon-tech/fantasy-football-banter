@@ -1,56 +1,56 @@
 {
   "season": "2026/2027",
   "league": "Fantasy Forge Banter",
-  "gameweek": 16,
+  "gameweek": 17,
   "gameweekFinished": true,
   "gameweeks": 38,
-  "totalPlayers": 11466583,
-  "updated": "2026-12-22T15:59:06.324Z",
+  "totalPlayers": 11496381,
+  "updated": "2026-12-28T19:16:30.010Z",
   "entries": [
     {
       "manager": "Con",
       "team": "2 Fast 2 DeZerbi-ous",
-      "total": 1069,
-      "gameweekPoints": 100,
+      "total": 1132,
+      "gameweekPoints": 63,
       "rank": 1,
       "lastRank": 1,
-      "overallRank": 42547
+      "overallRank": 55115
     },
     {
       "manager": "Steve",
       "team": "Millie Brobbey Brown",
-      "total": 1018,
-      "gameweekPoints": 81,
+      "total": 1092,
+      "gameweekPoints": 74,
       "rank": 2,
       "lastRank": 2,
-      "overallRank": 356414
+      "overallRank": 286354
     },
     {
       "manager": "Davs",
       "team": "Neymar Nay Less",
-      "total": 1001,
-      "gameweekPoints": 105,
+      "total": 1073,
+      "gameweekPoints": 72,
       "rank": 3,
       "lastRank": 3,
-      "overallRank": 589024
+      "overallRank": 521980
     },
     {
       "manager": "Joyce",
       "team": "GeorgeTeam",
-      "total": 878,
+      "total": 954,
       "gameweekPoints": 76,
       "rank": 4,
       "lastRank": 4,
-      "overallRank": 4359194
+      "overallRank": 3888960
     },
     {
       "manager": "Cuffe",
       "team": "cunha give us a lift",
-      "total": 849,
-      "gameweekPoints": 72,
+      "total": 906,
+      "gameweekPoints": 57,
       "rank": 5,
       "lastRank": 5,
-      "overallRank": 5424771
+      "overallRank": 5588228
     }
   ]
 }
